@@ -230,6 +230,9 @@ nav a:hover {
     color: white;
 }
 
+footer .student-info {
+    display: none;
+}
 
 @media screen and (max-width: 600px) {
 
@@ -254,8 +257,12 @@ nav a:hover {
         padding: 10px;
     }
 
+    footer .student-info {
+        display:none;
+    }
+
     .student-info {
-        margin-top: auto;
+        display: none;
         text-align: center;
     }
 
