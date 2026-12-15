@@ -258,7 +258,7 @@ footer .student-info {
     }
 
     footer .student-info {
-        display:none;
+        display:block;
     }
 
     .student-info {
