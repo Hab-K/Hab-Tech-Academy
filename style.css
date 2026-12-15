@@ -23,7 +23,7 @@ header {
 }
 
 /* Navigation */
-
+media
 
 /* Header */
 
@@ -228,4 +228,113 @@ nav a:hover {
     padding: 5px 10px;
     margin-top: 40px;
     color: white;
+}
+
+
+/* TABLET AND SMALL SCREENS */
+@media screen and (max-width: 768px) {
+
+    nav {
+        width: 180px;
+    }
+
+    header,
+    section,
+    footer {
+        margin-left: 180px;
+    }
+
+    .container {
+        justify-content: center;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    iframe,
+    video {
+        max-width: 100%;
+    }
+}
+
+
+/* MOBILE PHONES */
+@media screen and (max-width: 600px) {
+
+    /* Sidebar */
+    nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .sidebar-links {
+        text-align: center;
+    }
+
+    .sidebar-title {
+        margin: 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* Student information */
+    .student-info {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    /* Main content */
+    header,
+    section,
+    footer {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    /* Images */
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Tables */
+    table {
+        width: 100%;
+        display: block;
+        overflow-x: auto;
+    }
+
+    /* Multimedia */
+    iframe,
+    video {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Forms */
+    input,
+    textarea,
+    select {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Content containers */
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box {
+        width: 100%;
+        box-sizing: border-box;
+    }
 }
