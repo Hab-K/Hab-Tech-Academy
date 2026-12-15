@@ -258,11 +258,13 @@ footer .student-info {
     }
 
     footer .student-info {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
         display:block;
     }
 
     .student-info {
         display: none;
+        visibility: hidden;
         text-align: center;
     }
 
