@@ -1,0 +1,231 @@
+
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: black;
+}
+
+/* Header */
+
+header {
+    background-color: #183B56;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 28px;
+}
+
+/* Navigation */
+
+
+/* Header */
+
+header {
+    margin-left: 230px;
+    background-color: #183B56;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+
+/* Navigation Bar */
+
+nav {
+    background-color: #28536B;
+    width: 230px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 15px 0;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.sidebar-title {
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+}
+
+nav a:hover {
+    background-color: #183B56;
+}
+
+
+/* Main Content */
+
+section {
+    margin-left: 230px;
+    padding: 25px;
+}
+
+h2 {
+    color: #183B56;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #28536B;
+    color: white;
+}
+
+/* Lists */
+
+li {
+    margin: 8px;
+}
+
+/* Forms */
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    background-color: #183B56;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* Footer */
+
+footer {
+    margin-left: 230px;
+    background-color: #183B56;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+    margin: 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+nav {
+    background-color: #28536B;
+    width: 230px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 15px 0;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto;
+    font-family: cursive;
+}
+
+.sidebar-title {
+    color: rgb(221, 237, 236);
+    text-align: center;
+    font-size: 1.7rem;
+    padding: 10px;
+    font-family: cursive;
+}
+hr {
+    height: 3px;
+    background-color: aqua;
+    border: none;
+}
+a {
+    text-decoration: none;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-family: cursive;
+}
+
+nav a:hover {
+    background-color: #229e9a;
+}
+
+.student-info {
+    color: white;
+    border-top: 1px solid white;
+    padding: 15px;
+    font-size: 13px;
+    margin-top: auto;
+    font-family: cursive;
+}
+
+.student-info h3 {
+    color: white;
+    font-size: 16px;
+    font-family: cursive;
+}
+
+.student-info p {
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+    font-family: cursive;
+}
+
+.student-info a {
+    display: inline;
+    padding: 0;
+    text-decoration: underline;
+    font-family: cursive;
+}
+
+.video-container p{
+    background-color: #507fb9;
+    padding: 5px 10px;
+    margin-top: 40px;
+    color: white;
+}
